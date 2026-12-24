@@ -67,3 +67,18 @@ Hackintosh-ThinkPad-T14p-2023-21J70009CD
 - WhateverXe Graphics：https://github.com/b00t0x/WhateverXe-Graphics
 - OpenCorePkg：https://github.com/acidanthera/OpenCorePkg
 - Dortania macOS Tahoe 指南：https://dortania.github.io/OpenCore-Install-Guide/extras/tahoe.html
+
+#### 脱敏说明
+
+本仓库发布的 `EFI` 为脱敏后的参考副本，与自用 EFI 的差异仅限以下四项（`EFI/OC/config.plist` → `PlatformInfo/Generic`）：
+
+| 字段 | 脱敏后的值 |
+|---|---|
+| `SystemSerialNumber` | `SANITIZED_SN` |
+| `MLB` | `SANITIZED_MLB` |
+| `SystemUUID` | `00000000-0000-0000-0000-000000000000` |
+| `ROM` | `00:00:00:00:00:00` |
+
+此外，Wi-Fi 硬件 MAC 及历史 USB 网卡 MAC 未包含在仓库中，`._*` AppleDouble 文件、历史 `config.plist.bak-*` 备份、`configcopy.plist` 与 `EFI/Microsoft` 均未上传；`boot-args` 等其余配置保持原样。
+
+**请勿直接使用本仓库的序列号/MLB/UUID/ROM 引导**：这些值仅为占位符，使用前请生成或填入你自己的 SMBIOS 三码。
