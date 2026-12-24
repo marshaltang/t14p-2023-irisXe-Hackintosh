@@ -58,7 +58,7 @@ Hackintosh-ThinkPad-T14p-2023-21J70009CD
 - WhateverXe 0.9.0 DEBUG + 三屏/显示休眠/GPU Reset 场景曾出现 WindowServer watchdog / GPU Restart；EFI 已切换 0.9.0 RELEASE，持续观察。
 - 当前 SMBIOS MacBookPro16,2 为 T2 机型，但黑苹果无真实 T2 bridge，日志可能出现 `Failed to get bridge device`；OTA 可见性已通过 RestrictEvents `revpatch=sbvmm` 解决。
 - 无 S3 睡眠，仅支持 S0 Deep Idle；休眠方案暂时搁置。
-- 休眠问题，长时间锁屏可能导致 GPU Reset 死机
+- 休眠问题，长时间锁屏可能导致 GPU Reset 死机，详见：https://github.com/b00t0x/WhateverXe/issues/212
 
 
 #### 参考资料
